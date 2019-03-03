@@ -1,0 +1,1 @@
+E.g. sending an email and updating a template
